@@ -19,6 +19,6 @@ public class GameManager : MonoBehaviour
 
     public void DancingScene()
     {
-        SceneManager.LoadScene("Dancing Page");
+        SceneManager.LoadScene("Characters Scene");
     }
 }

@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Dancing Page.unity
     guid: 76c30156cadb2894081bdc45ae0c6d19
+  - enabled: 1
+    path: Assets/Scenes/Characters Scene.unity
+    guid: fc48cb4041d7b014e9bc5955cd29f3b3
   m_configObjects: {}
